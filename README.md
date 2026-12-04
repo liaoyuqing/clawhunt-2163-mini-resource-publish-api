@@ -106,13 +106,13 @@ python -m pytest -v
 实际结果（本机 Python 3.11.9 / pytest 8.4.2，完整输出见 `docs/test-run.log`）：
 
 ```
-51 passed, 1 warning in 15.29s
+55 passed, 1 warning in 15.35s
 ```
 
 联系方式样例集单独跑（完整输出见 `docs/contact-samples.log`）：
 
 ```
-32 passed, 1 warning in 11.02s
+32 passed, 1 warning in 20.51s
 ```
 
 有用例全部使用虚构数据：样例号码用 `13800000000` 这类假号段，邮箱一律
@@ -132,6 +132,7 @@ python -m pytest -v
 | 相似标题 409 / force 通过 | `tests/test_duplicate_title.py` | `test_similar_title_returns_409_then_force_succeeds` |
 | 审核队列桩收到资源 id 且状态 pending_review | `tests/test_review_queue.py` | `test_review_queue_stub_receives_resource_id` |
 | msgSecCheck 命中 / 不命中 | `tests/test_msgsec.py` | `test_msgsec_hit_returns_422_content_risky` / `test_msgsec_no_hit_passes` |
+| 跨企业隔离 | `tests/test_tenant_isolation.py` | `test_other_org_cannot_edit_resource` / `test_other_org_cannot_submit_resource` / `test_images_owned_by_another_org_are_rejected` |
 
 ## 目录
 
