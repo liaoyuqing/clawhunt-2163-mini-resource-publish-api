@@ -1,0 +1,16 @@
+[project]
+name = "clawhunt-2163-mini-resource-publish-api"
+version = "1.0.0"
+description = "会员空间平台 · 资源发布与编辑接口（草稿、提交审核、联系方式拦截）"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn==0.34.0",
+    "SQLAlchemy==2.0.36",
+    "pydantic==2.10.4",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
